@@ -1,13 +1,13 @@
 #include <stdio.h>
 
 int main() {
-    int T, A, B;
-    scanf("%d", &T);
+    float P, R, T, SI;
 
-    for(int i = 0; i < T; i++) {
-        scanf("%d %d", &A, &B);
-        printf("%d\n", A + B);
-    }
+    scanf("%f %f %f", &P, &R, &T);
+
+    SI = (P * R * T) / 100;
+
+    printf("%.2f", SI);
 
     return 0;
 }

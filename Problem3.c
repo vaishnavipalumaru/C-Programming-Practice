@@ -1,22 +1,15 @@
 #include <stdio.h>
 
 int main() {
-    int T;
-    char ch;
+    int A, B, C;
 
-    scanf("%d", &T);
+    scanf("%d %d %d", &A, &B, &C);
 
-    for(int i = 0; i < T; i++) {
-        scanf(" %c", &ch);
-
-        if(ch == 'B' || ch == 'b')
-            printf("BattleShip\n");
-        else if(ch == 'C' || ch == 'c')
-            printf("Cruiser\n");
-        else if(ch == 'D' || ch == 'd')
-            printf("Destroyer\n");
-        else if(ch == 'F' || ch == 'f')
-            printf("Frigate\n");
+    if (A > 0 && B > 0 && C > 0 && A + B + C == 180) {
+        printf("YES");
+    }
+    else {
+        printf("NO");
     }
 
     return 0;

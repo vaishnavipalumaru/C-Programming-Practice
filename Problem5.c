@@ -1,19 +1,15 @@
 #include <stdio.h>
 
 int main() {
-    int T, A, B, C;
+    int Y;
 
-    scanf("%d", &T);
+    scanf("%d", &Y);
 
-    for(int i = 0; i < T; i++) {
-        scanf("%d %d %d", &A, &B, &C);
-
-        if(A + B + C == 180) {
-            printf("YES\n");
-        }
-        else {
-            printf("NO\n");
-        }
+    if (Y % 400 == 0 || (Y % 4 == 0 && Y % 100 != 0)) {
+        printf("YES");
+    }
+    else {
+        printf("NO");
     }
 
     return 0;

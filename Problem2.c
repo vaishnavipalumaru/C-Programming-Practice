@@ -1,13 +1,13 @@
 #include <stdio.h>
 
 int main() {
-    int T, A, B;
-    scanf("%d", &T);
+    float C, F;
 
-    for(int i = 0; i < T; i++) {
-        scanf("%d %d", &A, &B);
-        printf("%d\n", A % B);
-    }
+    scanf("%f", &C);
+
+    F = (C * 9 / 5) + 32;
+
+    printf("%.2f", F);
 
     return 0;
 }
